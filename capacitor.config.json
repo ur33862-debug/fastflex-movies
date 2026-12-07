@@ -1,0 +1,8 @@
+{
+  "appId": "com.fastflexmovies.app",
+  "appName": "Fast Flex Movies",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
